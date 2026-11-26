@@ -1,0 +1,8 @@
+torch
+transformers
+datasets
+tqdm
+zstandard
+matplotlib
+numpy
+pillow
